@@ -1,6 +1,8 @@
 #ifndef SOLAR_CALC_H
 #define SOLAR_CALC_H
 
+#include <stdbool.h>
+
 #ifdef __cplusplus
 extern "C" {
 #endif
@@ -53,6 +55,8 @@ typedef struct
 
     double azimuth_angle;
 
+    bool valid;
+
 } solar_data_t;
 
 
@@ -60,7 +64,7 @@ typedef struct
  * Main Solar Calculation Function
  *========================================================*/
 
-void solar_calculate(solar_data_t *solar);
+bool solar_calculate(solar_data_t *solar);
 
 
 /*=========================================================
